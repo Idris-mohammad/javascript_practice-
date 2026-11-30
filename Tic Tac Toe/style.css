@@ -1,0 +1,44 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 450px;
+    border: 1px solid black;
+}
+
+.box {
+    border: 1px solid black;
+    min-height: 150px;
+
+    font-size: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box:hover {
+    background: lightblue;
+    transition: .3s;
+}
+
+/* Better styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    height: 100vh;
+
+}
+
+.box:hover {
+    cursor: pointer;
+}
